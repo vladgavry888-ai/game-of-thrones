@@ -1,0 +1,33 @@
+body{
+    font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  background-color: rgb(194, 184, 159);
+}
+h1{
+  color: rgb(255, 255, 255);
+  text-align: center;
+  background-color: rgb(169, 73, 73);
+}
+a{
+  color: rgb(187, 68, 36);
+} 
+span{
+  color: rgb(168, 0, 0);
+  font-weight: 700;
+}
+.i1{
+  color: rgb(148, 37, 17);
+
+}
+.i2{
+  color: rgb(61, 8, 8);
+}
+img {
+  border: 15px solid rgb(98, 35, 35);
+  width: 500px ;
+  height: 300px;
+  object-fit: cover;
+  margin: 5px;
+}
